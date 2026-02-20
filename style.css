@@ -1,0 +1,165 @@
+/* Import a cleaner font for a modern feel */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap');
+
+/* General Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', 'Segoe UI', sans-serif; /* */
+}
+
+body {
+    background-color: #f8fafc; /* Softer background for better contrast */
+    color: #1e293b; /* Refined dark slate for readability */
+    line-height: 1.7; /* */
+}
+
+/* Navigation - Made Sticky and Polished */
+header {
+    background: #004a99; /* Kept Original Color */
+    padding: 1.2rem 8%;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center; /* */
+}
+
+.logo {
+    font-size: 1.4rem;
+    font-weight: 800;
+    color: white;
+    letter-spacing: -0.5px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none; /* */
+    gap: 30px; /* Modern spacing instead of margins */
+}
+
+nav ul li a {
+    color: rgba(255, 255, 255, 0.9);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.95rem;
+    transition: 0.3s ease; /* */
+}
+
+nav ul li a:hover, nav ul li a.active {
+    color: #ffcc00; /* Kept Original Gold */
+}
+
+nav ul li a.active {
+    border-bottom: 2px solid #ffcc00; /* */
+    padding-bottom: 5px;
+}
+
+/* Hero Section - Added Visual Depth */
+.hero {
+    text-align: center;
+    padding: 120px 20px;
+    background: linear-gradient(rgba(0, 74, 153, 0.85), rgba(0, 30, 60, 0.9)), 
+                url('https://via.placeholder.com/1200x600'); /* */
+    background-size: cover;
+    background-position: center;
+    color: white;
+}
+
+.hero h1 {
+    font-size: 3.2rem;
+    font-weight: 800;
+    margin-bottom: 20px;
+    max-width: 800px;
+    margin-inline: auto;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    opacity: 0.9;
+    max-width: 600px;
+    margin: 0 auto; /* */
+}
+
+/* Market Grid - Improved Layout */
+.market-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); /* */
+    gap: 32px;
+    padding: 80px 8%;
+}
+
+.card {
+    background: white;
+    padding: 40px 30px;
+    border-radius: 16px; /* Rounder, modern corners */
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.05); /* Soft shadow */
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275); /* */
+    display: flex;
+    flex-direction: column;
+}
+
+.card:hover {
+    transform: translateY(-12px); /* */
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+    border-color: #004a99;
+}
+
+/* Highlighted card using your specific blue */
+.card.highlight {
+    border: 2px solid #004a99; /* */
+    background: linear-gradient(to bottom right, #ffffff, #f0f7ff);
+}
+
+.card h3 {
+    margin-bottom: 15px;
+    color: #004a99; /* */
+    font-size: 1.3rem;
+    font-weight: 700;
+}
+
+.card p {
+    color: #64748b;
+    font-size: 1rem;
+    flex-grow: 1; /* Pushes button to the bottom consistently */
+}
+
+/* Buttons */
+.btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 12px 24px;
+    background: #004a99; /* */
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    text-align: center;
+    transition: 0.3s ease; /* */
+}
+
+.btn:hover {
+    background: #003366; /* */
+    box-shadow: 0 4px 12px rgba(0, 74, 153, 0.3);
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 50px 20px;
+    background: #0f172a; /* Slightly more modern dark blue-grey */
+    color: #94a3b8; /* */
+    border-top: 1px solid #1e293b;
+}
+
+footer p {
+    font-size: 0.9rem;
+}

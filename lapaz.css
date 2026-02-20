@@ -1,0 +1,112 @@
+/* --- GLOBAL STYLES (Required for Nav/Header) --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+}
+
+body {
+    background-color: #f4f7f6;
+    color: #333;
+    line-height: 1.6;
+}
+
+header {
+    background: #004a99; /* Navy Blue */
+    color: white;
+    padding: 1rem 5%;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav ul li { margin-left: 20px; }
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav ul li a.active { border-bottom: 2px solid #ffcc00; }
+
+/* --- LA PAZ BLUE DESIGN --- */
+.content-container {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.lapaz-banner {
+    background: #005bb7; /* Custom Blue for La Paz */
+    color: white;
+    padding: 50px 20px;
+    text-align: center;
+    border-radius: 10px;
+    margin-bottom: 30px;
+}
+
+.budget-badge {
+    display: inline-block;
+    background: #ffcc00; /* Yellow accent */
+    color: #333;
+    padding: 10px 20px;
+    border-radius: 50px;
+    font-weight: bold;
+    margin-top: 15px;
+    font-size: 1.2rem;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.info-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 30px;
+}
+
+.focus-box {
+    background: #ebf5ff;
+    border: 1px dashed #004a99;
+    padding: 20px;
+    margin-top: 25px;
+    border-radius: 8px;
+}
+
+.focus-box h3 {
+    color: #004a99;
+    margin-bottom: 10px;
+}
+
+.focus-box ul {
+    list-style-type: none;
+}
+
+.focus-box li {
+    margin-bottom: 10px;
+    padding-left: 5px; /* Added missing property */
+}
+
+.impact-sidebar {
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    border-left: 4px solid #ffcc00;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #222;
+    color: #ccc;
+    margin-top: 50px;
+}

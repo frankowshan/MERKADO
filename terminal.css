@@ -1,0 +1,106 @@
+/* --- GLOBAL STYLES (REQUIRED FOR EVERY PAGE) --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background-color: #f4f7f6;
+    color: #333;
+    line-height: 1.6;
+}
+
+header {
+    background: #004a99;
+    color: white;
+    padding: 1rem 5%;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav ul li {
+    margin-left: 20px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav ul li a.active {
+    border-bottom: 2px solid #ffcc00;
+}
+
+/* --- TERMINAL MARKET SPECIFIC DESIGN --- */
+.content-container {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.market-header {
+    text-align: center;
+    margin-bottom: 40px;
+    padding: 40px;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+.market-header h1 {
+    color: #004a99;
+    font-size: 2.5rem;
+}
+
+.info-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 30px;
+    margin-bottom: 40px;
+}
+
+.history-section {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+}
+
+.feature-list {
+    list-style: none;
+    background: #eef4fb;
+    padding: 25px;
+    border-left: 6px solid #004a99;
+    border-radius: 0 12px 12px 0;
+}
+
+.feature-list li {
+    margin-bottom: 15px;
+}
+
+.vendor-highlights {
+    background: #004a99;
+    color: white;
+    padding: 40px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #222;
+    color: #ccc;
+    margin-top: 50px;
+}
